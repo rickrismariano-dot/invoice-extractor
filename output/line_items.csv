@@ -1,0 +1,96 @@
+file,invoice_no,description,qty,unit_price,amount
+invoice_01.pdf,BA-24000,Toner cartridge 85A,8.0,1850.0,14800.0
+invoice_01.pdf,BA-24000,"Stapler, heavy duty",4.0,420.0,1680.0
+invoice_01.pdf,BA-24000,"Ballpen, box of 12",11.0,96.0,1056.0
+invoice_01.pdf,BA-24000,"A4 bond paper, ream",1.0,245.0,245.0
+invoice_02.pdf,NO-24007,"RJ45 connectors, pack of 100",10.0,650.0,6500.0
+invoice_02.pdf,NO-24007,Patch panel 24-port,4.0,2300.0,9200.0
+invoice_02.pdf,NO-24007,"Cat6 cable, 305m box",1.0,7400.0,7400.0
+invoice_03.pdf,SI-24014,16-channel NVR,2.0,14500.0,29000.0
+invoice_03.pdf,SI-24014,4MP dome camera,3.0,3900.0,11700.0
+invoice_04.pdf,GR-24021,"Aircon cleaning, per unit",4.0,1500.0,6000.0
+invoice_04.pdf,GR-24021,Pest control treatment,3.0,3500.0,10500.0
+invoice_05.pdf,BA-24028,"Ballpen, box of 12",12.0,96.0,1152.0
+invoice_05.pdf,BA-24028,"A4 bond paper, ream",4.0,245.0,980.0
+invoice_06.pdf,NO-24035,Patch panel 24-port,5.0,2300.0,11500.0
+invoice_06.pdf,NO-24035,"Cat6 cable, 305m box",2.0,7400.0,14800.0
+invoice_06.pdf,NO-24035,8-port PoE switch,6.0,5200.0,31200.0
+invoice_07.pdf,SI-24042,"Installation labor, per camera",5.0,1200.0,6000.0
+invoice_07.pdf,SI-24042,4MP dome camera,6.0,3900.0,23400.0
+invoice_08.pdf,GR-24049,"Aircon cleaning, per unit",12.0,1500.0,18000.0
+invoice_08.pdf,GR-24049,"Janitorial service, monthly",3.0,18000.0,54000.0
+invoice_08.pdf,GR-24049,Pest control treatment,1.0,3500.0,3500.0
+invoice_09.pdf,BA-24056,"Stapler, heavy duty",6.0,420.0,2520.0
+invoice_09.pdf,BA-24056,"A4 bond paper, ream",7.0,245.0,1715.0
+invoice_09.pdf,BA-24056,"Ballpen, box of 12",10.0,96.0,960.0
+invoice_10.pdf,NO-24063,"RJ45 connectors, pack of 100",4.0,650.0,2600.0
+invoice_10.pdf,NO-24063,8-port PoE switch,8.0,5200.0,41600.0
+invoice_10.pdf,NO-24063,"Cat6 cable, 305m box",6.0,7400.0,44400.0
+invoice_10.pdf,NO-24063,Patch panel 24-port,9.0,2300.0,20700.0
+invoice_11.pdf,SI-24070,4MP dome camera,5.0,3900.0,19500.0
+invoice_11.pdf,SI-24070,"Installation labor, per camera",1.0,1200.0,1200.0
+invoice_11.pdf,SI-24070,8TB surveillance HDD,7.0,9800.0,68600.0
+invoice_12.pdf,GR-24077,"Aircon cleaning, per unit",12.0,1500.0,18000.0
+invoice_12.pdf,GR-24077,"Janitorial service, monthly",9.0,18000.0,162000.0
+invoice_12.pdf,GR-24077,Pest control treatment,2.0,3500.0,7000.0
+invoice_13.pdf,BA-24084,"A4 bond paper, ream",3.0,245.0,735.0
+invoice_13.pdf,BA-24084,Toner cartridge 85A,12.0,1850.0,22200.0
+invoice_14.pdf,NO-24091,"Cat6 cable, 305m box",4.0,7400.0,29600.0
+invoice_14.pdf,NO-24091,Patch panel 24-port,12.0,2300.0,27600.0
+invoice_14.pdf,NO-24091,"RJ45 connectors, pack of 100",10.0,650.0,6500.0
+invoice_14.pdf,NO-24091,8-port PoE switch,6.0,5200.0,31200.0
+invoice_15.pdf,SI-24098,8TB surveillance HDD,8.0,9800.0,78400.0
+invoice_15.pdf,SI-24098,4MP dome camera,6.0,3900.0,23400.0
+invoice_15.pdf,SI-24098,"Installation labor, per camera",4.0,1200.0,4800.0
+invoice_16.pdf,GR-24105,"Aircon cleaning, per unit",6.0,1500.0,9000.0
+invoice_16.pdf,GR-24105,Pest control treatment,3.0,3500.0,10500.0
+invoice_16.pdf,GR-24105,"Janitorial service, monthly",1.0,18000.0,18000.0
+invoice_17.pdf,BA-24112,"Ballpen, box of 12",8.0,96.0,768.0
+invoice_17.pdf,BA-24112,Toner cartridge 85A,12.0,1850.0,22200.0
+invoice_17.pdf,BA-24112,"Stapler, heavy duty",12.0,420.0,5040.0
+invoice_18.pdf,NO-24119,Patch panel 24-port,2.0,2300.0,4600.0
+invoice_18.pdf,NO-24119,"RJ45 connectors, pack of 100",7.0,650.0,4550.0
+invoice_18.pdf,NO-24119,"Cat6 cable, 305m box",9.0,7400.0,66600.0
+invoice_19.pdf,SI-24126,8TB surveillance HDD,5.0,9800.0,49000.0
+invoice_19.pdf,SI-24126,4MP dome camera,9.0,3900.0,35100.0
+invoice_19.pdf,SI-24126,16-channel NVR,9.0,14500.0,130500.0
+invoice_20.pdf,GR-24133,"Janitorial service, monthly",9.0,18000.0,162000.0
+invoice_20.pdf,GR-24133,Pest control treatment,12.0,3500.0,42000.0
+invoice_21.pdf,BA-24140,Toner cartridge 85A,8.0,1850.0,14800.0
+invoice_21.pdf,BA-24140,"Ballpen, box of 12",9.0,96.0,864.0
+invoice_21.pdf,BA-24140,"A4 bond paper, ream",5.0,245.0,1225.0
+invoice_21.pdf,BA-24140,"Stapler, heavy duty",6.0,420.0,2520.0
+invoice_22.pdf,NO-24147,8-port PoE switch,12.0,5200.0,62400.0
+invoice_22.pdf,NO-24147,"RJ45 connectors, pack of 100",7.0,650.0,4550.0
+invoice_22.pdf,NO-24147,Patch panel 24-port,6.0,2300.0,13800.0
+invoice_22.pdf,NO-24147,"Cat6 cable, 305m box",3.0,7400.0,22200.0
+invoice_22_resent.pdf,NO-24147,8-port PoE switch,12.0,5200.0,62400.0
+invoice_22_resent.pdf,NO-24147,"RJ45 connectors, pack of 100",7.0,650.0,4550.0
+invoice_22_resent.pdf,NO-24147,Patch panel 24-port,6.0,2300.0,13800.0
+invoice_22_resent.pdf,NO-24147,"Cat6 cable, 305m box",3.0,7400.0,22200.0
+invoice_23.pdf,SI-24154,8TB surveillance HDD,6.0,9800.0,58800.0
+invoice_23.pdf,SI-24154,"Installation labor, per camera",8.0,1200.0,9600.0
+invoice_23.pdf,SI-24154,4MP dome camera,5.0,3900.0,19500.0
+invoice_23.pdf,SI-24154,16-channel NVR,12.0,14500.0,174000.0
+invoice_24.pdf,GR-24161,"Janitorial service, monthly",4.0,18000.0,72000.0
+invoice_24.pdf,GR-24161,Pest control treatment,3.0,3500.0,10500.0
+invoice_24.pdf,GR-24161,"Aircon cleaning, per unit",10.0,1500.0,15000.0
+invoice_25.pdf,BA-24168,"Ballpen, box of 12",3.0,96.0,288.0
+invoice_25.pdf,BA-24168,Toner cartridge 85A,11.0,1850.0,20350.0
+invoice_26.pdf,NO-24175,"Cat6 cable, 305m box",2.0,7400.0,14800.0
+invoice_26.pdf,NO-24175,Patch panel 24-port,6.0,2300.0,13800.0
+invoice_27.pdf,SI-24182,4MP dome camera,7.0,3900.0,27300.0
+invoice_27.pdf,SI-24182,8TB surveillance HDD,11.0,9800.0,107800.0
+invoice_27.pdf,SI-24182,"Installation labor, per camera",10.0,1200.0,12000.0
+invoice_27.pdf,SI-24182,16-channel NVR,2.0,14500.0,29000.0
+invoice_28.pdf,GR-24189,"Aircon cleaning, per unit",5.0,1500.0,7500.0
+invoice_28.pdf,GR-24189,"Janitorial service, monthly",7.0,18000.0,126000.0
+invoice_28.pdf,GR-24189,Pest control treatment,2.0,3500.0,7000.0
+invoice_29.pdf,BA-24196,Toner cartridge 85A,10.0,1850.0,18500.0
+invoice_29.pdf,BA-24196,"A4 bond paper, ream",5.0,245.0,1225.0
+invoice_29.pdf,BA-24196,"Ballpen, box of 12",6.0,96.0,576.0
+invoice_29.pdf,BA-24196,"Stapler, heavy duty",3.0,420.0,1260.0
+invoice_30.pdf,NO-24203,8-port PoE switch,10.0,5200.0,52000.0
+invoice_30.pdf,NO-24203,"RJ45 connectors, pack of 100",7.0,650.0,4550.0
+invoice_30.pdf,NO-24203,"Cat6 cable, 305m box",10.0,7400.0,74000.0
+invoice_30.pdf,NO-24203,Patch panel 24-port,8.0,2300.0,18400.0

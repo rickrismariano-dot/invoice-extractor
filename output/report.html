@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Invoice extraction</title><style>* { box-sizing: border-box; }
+@page { size: 1280px 680px; margin: 0; }
+body { font-family: Inter, "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1d2733; }
+header { background: #7a2e0e; color: #fff; padding: 16px 26px; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 4px 0 0; color: #f3d9cc; font-size: 13px; }
+main { padding: 16px 26px; }
+.cards { display: flex; gap: 10px; margin-bottom: 14px; }
+.card { flex: 1; background: #fff; border: 1px solid #dde3ea; border-radius: 6px; padding: 10px 12px; }
+.card .k { font-size: 11px; color: #5a6878; }
+.card .v { font-size: 20px; font-weight: 700; color: #7a2e0e; margin-top: 2px; }
+.grid { display: flex; gap: 14px; margin-bottom: 14px; }
+.grid section { flex: 1; }
+section { background: #fff; border: 1px solid #dde3ea; border-radius: 8px; padding: 12px 14px; }
+h2 { font-size: 14px; margin: 0 0 10px; color: #7a2e0e; }
+table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+th { text-align: left; background: #fbf1ec; color: #5c3a2c; font-weight: 600; padding: 5px 6px; text-transform: capitalize; }
+td { padding: 4px 6px; border-bottom: 1px solid #edf0f4; }
+.note, .more { font-size: 11px; color: #6b7a8a; margin: 6px 0 0; }
+section { margin-bottom: 14px; }
+</style></head><body>
+<header><h1>Invoice Extraction and Validation</h1><p>Supplier PDFs in 4 different layouts read into structured data, checked for math, VAT, PO match and duplicates. Sample data only.</p></header>
+<main><div class="cards"><div class="card"><div class="k">PDFs read</div><div class="v">31</div></div><div class="card"><div class="k">Line items</div><div class="v">95</div></div><div class="card"><div class="k">Fields captured</div><div class="v">248 of 248</div></div><div class="card"><div class="k">Ready to post</div><div class="v">26 (PHP 2,404,034)</div></div><div class="card"><div class="k">Needs review</div><div class="v">5</div></div></div>
+<section><h2>Needs review before posting</h2><table><thead><tr><th>File</th><th>Supplier</th><th>Invoice</th><th>Total</th><th>Why</th></tr></thead><tbody><tr><td>invoice_07.pdf</td><td>Silverline Security Systems</td><td>SI-24042</td><td>33,428.00</td><td>Total 33,428.00 is not subtotal plus VAT (32,928.00)</td></tr><tr><td>invoice_10.pdf</td><td>Northpoint Networks Inc.</td><td>NO-24063</td><td>120,230.00</td><td>VAT 10,930.00 is not 12% of 109,300.00 (13,116.00)</td></tr><tr><td>invoice_14.pdf</td><td>Northpoint Networks Inc.</td><td>NO-24091</td><td>106,288.00</td><td>PO PO-2026-9999 is not on file</td></tr><tr><td>invoice_18.pdf</td><td>Northpoint Networks Inc.</td><td>NO-24119</td><td>84,840.00</td><td>Total 84,840.00 is over the PO&#x27;s approved 60,600.00</td></tr><tr><td>invoice_22_resent.pdf</td><td>Northpoint Networks Inc.</td><td>NO-24147</td><td>115,304.00</td><td>Duplicate of invoice_22.pdf (same supplier and invoice number)</td></tr></tbody></table></section>
+<section><h2>Ready to post (first 8)</h2><table><thead><tr><th>Supplier</th><th>Invoice</th><th>Date</th><th>PO</th><th>Lines</th><th>Total</th></tr></thead><tbody><tr><td>Bayside Office Supply Co.</td><td>BA-24000</td><td>2026-11-09</td><td>PO-2026-1100</td><td>4</td><td>19,914.72</td></tr><tr><td>Northpoint Networks Inc.</td><td>NO-24007</td><td>2026-11-28</td><td>PO-2026-1101</td><td>3</td><td>25,872.00</td></tr><tr><td>Silverline Security Systems</td><td>SI-24014</td><td>2026-11-10</td><td>PO-2026-1102</td><td>2</td><td>45,584.00</td></tr><tr><td>Greenleaf Facilities Services</td><td>GR-24021</td><td>2026-11-20</td><td>PO-2026-1103</td><td>2</td><td>18,480.00</td></tr><tr><td>Bayside Office Supply Co.</td><td>BA-24028</td><td>2026-11-21</td><td>PO-2026-1104</td><td>2</td><td>2,387.84</td></tr><tr><td>Northpoint Networks Inc.</td><td>NO-24035</td><td>2026-12-10</td><td>PO-2026-1105</td><td>3</td><td>64,400.00</td></tr><tr><td>Greenleaf Facilities Services</td><td>GR-24049</td><td>2026-11-03</td><td>PO-2026-1107</td><td>3</td><td>84,560.00</td></tr><tr><td>Bayside Office Supply Co.</td><td>BA-24056</td><td>2026-11-30</td><td>PO-2026-1108</td><td>3</td><td>5,818.40</td></tr></tbody></table></section>
+</main></body></html>

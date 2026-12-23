@@ -1,0 +1,32 @@
+file,supplier,tin,invoice_no,invoice_date,due_date,po_number,lines,subtotal,vat,total,status,issues
+invoice_01.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24000,2026-11-09,2026-12-09,PO-2026-1100,4,17781.0,2133.72,19914.72,Ready to post,
+invoice_02.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24007,2026-11-28,2026-12-28,PO-2026-1101,3,23100.0,2772.0,25872.0,Ready to post,
+invoice_03.pdf,Silverline Security Systems,345-678-912-000,SI-24014,2026-11-10,2026-11-25,PO-2026-1102,2,40700.0,4884.0,45584.0,Ready to post,
+invoice_04.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24021,2026-11-20,2026-12-20,PO-2026-1103,2,16500.0,1980.0,18480.0,Ready to post,
+invoice_05.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24028,2026-11-21,2026-12-06,PO-2026-1104,2,2132.0,255.84,2387.84,Ready to post,
+invoice_06.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24035,2026-12-10,2027-01-24,PO-2026-1105,3,57500.0,6900.0,64400.0,Ready to post,
+invoice_07.pdf,Silverline Security Systems,345-678-912-000,SI-24042,2026-12-02,2027-01-16,PO-2026-1106,2,29400.0,3528.0,33428.0,Needs review,"Total 33,428.00 is not subtotal plus VAT (32,928.00)"
+invoice_08.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24049,2026-11-03,2026-12-18,PO-2026-1107,3,75500.0,9060.0,84560.0,Ready to post,
+invoice_09.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24056,2026-11-30,2026-12-15,PO-2026-1108,3,5195.0,623.4,5818.4,Ready to post,
+invoice_10.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24063,2026-12-05,2027-01-04,PO-2026-1109,4,109300.0,10930.0,120230.0,Needs review,"VAT 10,930.00 is not 12% of 109,300.00 (13,116.00)"
+invoice_11.pdf,Silverline Security Systems,345-678-912-000,SI-24070,2026-11-15,2026-12-15,PO-2026-1110,3,89300.0,10716.0,100016.0,Ready to post,
+invoice_12.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24077,2026-11-22,2026-12-22,PO-2026-1111,3,187000.0,22440.0,209440.0,Ready to post,
+invoice_13.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24084,2026-12-02,2026-12-17,PO-2026-1112,2,22935.0,2752.2,25687.2,Ready to post,
+invoice_14.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24091,2026-12-01,2027-01-15,PO-2026-9999,4,94900.0,11388.0,106288.0,Needs review,PO PO-2026-9999 is not on file
+invoice_15.pdf,Silverline Security Systems,345-678-912-000,SI-24098,2026-12-08,2026-12-23,PO-2026-1114,3,106600.0,12792.0,119392.0,Ready to post,
+invoice_16.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24105,2026-11-20,2026-12-05,PO-2026-1115,3,37500.0,4500.0,42000.0,Ready to post,
+invoice_17.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24112,2026-12-02,2027-01-01,PO-2026-1116,3,28008.0,3360.96,31368.96,Ready to post,
+invoice_18.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24119,2026-12-12,2027-01-11,PO-2026-1117,3,75750.0,9090.0,84840.0,Needs review,"Total 84,840.00 is over the PO's approved 60,600.00"
+invoice_19.pdf,Silverline Security Systems,345-678-912-000,SI-24126,2026-11-06,2026-12-06,PO-2026-1118,3,214600.0,25752.0,240352.0,Ready to post,
+invoice_20.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24133,2026-12-03,2027-01-02,PO-2026-1119,2,204000.0,24480.0,228480.0,Ready to post,
+invoice_21.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24140,2026-12-01,2026-12-31,PO-2026-1120,4,19409.0,2329.08,21738.08,Ready to post,
+invoice_22.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24147,2026-11-25,2026-12-25,PO-2026-1121,4,102950.0,12354.0,115304.0,Ready to post,
+invoice_22_resent.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24147,2026-11-25,2026-12-25,PO-2026-1121,4,102950.0,12354.0,115304.0,Needs review,Duplicate of invoice_22.pdf (same supplier and invoice number)
+invoice_23.pdf,Silverline Security Systems,345-678-912-000,SI-24154,2026-11-28,2026-12-13,PO-2026-1122,4,261900.0,31428.0,293328.0,Ready to post,
+invoice_24.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24161,2026-12-11,2027-01-25,PO-2026-1123,3,97500.0,11700.0,109200.0,Ready to post,
+invoice_25.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24168,2026-12-02,2026-12-17,PO-2026-1124,2,20638.0,2476.56,23114.56,Ready to post,
+invoice_26.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24175,2026-12-02,2026-12-17,PO-2026-1125,2,28600.0,3432.0,32032.0,Ready to post,
+invoice_27.pdf,Silverline Security Systems,345-678-912-000,SI-24182,2026-11-17,2027-01-01,PO-2026-1126,4,176100.0,21132.0,197232.0,Ready to post,
+invoice_28.pdf,Greenleaf Facilities Services,456-789-123-000,GR-24189,2026-11-04,2026-12-19,PO-2026-1127,3,140500.0,16860.0,157360.0,Ready to post,
+invoice_29.pdf,Bayside Office Supply Co.,123-456-789-000,BA-24196,2026-11-28,2027-01-12,PO-2026-1128,4,21561.0,2587.32,24148.32,Ready to post,
+invoice_30.pdf,Northpoint Networks Inc.,234-567-891-000,NO-24203,2026-11-10,2026-12-25,PO-2026-1129,4,148950.0,17874.0,166824.0,Ready to post,
